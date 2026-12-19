@@ -393,7 +393,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            AppNavigation()
+            AppNavigate()
         }
     }
 }
@@ -405,7 +405,7 @@ object First
 data class Second(val name: String)
 
 @Composable
-fun AppNavigation() {
+fun AppNavigate() {
     val navController = rememberNavController()
     NavHost(
         navController = navController,
